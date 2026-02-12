@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="flower-container"></div>
+
+    <div class="card">
+        <div class="image-container">
+            <img src="Rapunzel.png" alt="Rapunzel" class="main-character">
+        </div>
+        
+        <div class="content">
+            <h1>Will you be my Valentine?</h1>
+            <p>My Princess Serenity 🌸</p>
+            
+            <div class="buttons">
+                <button id="yesBtn">Yes! 💜</button>
+                <button id="noBtn">No ❌</button>
+            </div>
+        </div>
+
+        <div id="success-message" class="hidden">
+            <h2> My wifey said yes💜</h2>
+            <p> I love you </p>
+            <div class="music-player">
+                <p>🎵 Playing: Young and Beautiful</p>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="young-and-beautiful.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Rapunzel Theme: Soft Purple to Pink Gradient */
+    background: linear-gradient(135deg, #bfa2db 0%, #f0c3e6 100%);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden; 
+}
+
+/* Glass Card Effect */
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2.5rem;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(106, 27, 154, 0.2);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    z-index: 10;
+    position: relative;
+    border: 3px solid #fff;
+}
+
+.main-character {
+    width: 180px; /* Adjusted size for your Rapunzel image */
+    height: auto;
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.2));
+    margin-bottom: 1rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Typography */
+h1 {
+    font-family: 'Dancing Script', cursive;
+    color: #6a1b9a; /* Deep Purple */
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    color: #4a148c;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+#yesBtn {
+    background-color: #d500f9; /* Vivid Purple/Pink */
+    color: white;
+    box-shadow: 0 5px 15px rgba(213, 0, 249, 0.3);
+}
+
+#yesBtn:hover {
+    transform: scale(1.1);
+    background-color: #aa00ff;
+}
+
+#noBtn {
+    background-color: #f3e5f5;
+    color: #888;
+    position: relative; 
+}
+
+/* Success Message */
+.hidden {
+    display: none;
+}
+
+.show-success .content {
+    display: none;
+}
+
+.show-success #success-message {
+    display: block;
+    animation: popIn 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+.music-player {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #6a1b9a;
+}
+
+/* Animations */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Falling Flowers */
+.flower {
+    position: absolute;
+    top: -10vh;
+    opacity: 0.9;
+    animation: fall linear forwards; /* 'forwards' ensures they don't reset weirdly */
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(110vh) rotate(360deg); }
+}
